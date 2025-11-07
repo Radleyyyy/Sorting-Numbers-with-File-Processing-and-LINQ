@@ -23,88 +23,86 @@ Partial Class Form1
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.Label1 = New System.Windows.Forms.Label()
-        Me.NumericUpDown1 = New System.Windows.Forms.NumericUpDown()
-        Me.Button1 = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
+        Me.Write = New System.Windows.Forms.Button()
+        Me.Read = New System.Windows.Forms.Button()
         Me.ListBox1 = New System.Windows.Forms.ListBox()
-        Me.Button3 = New System.Windows.Forms.Button()
-        CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.Sort = New System.Windows.Forms.Button()
+        Me.TextBox1 = New System.Windows.Forms.TextBox()
         Me.SuspendLayout()
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(165, 88)
+        Me.Label1.Location = New System.Drawing.Point(237, 66)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(87, 13)
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "Enter a Number: "
         '
-        'NumericUpDown1
+        'Write
         '
-        Me.NumericUpDown1.Location = New System.Drawing.Point(258, 86)
-        Me.NumericUpDown1.Name = "NumericUpDown1"
-        Me.NumericUpDown1.Size = New System.Drawing.Size(120, 20)
-        Me.NumericUpDown1.TabIndex = 1
+        Me.Write.Location = New System.Drawing.Point(281, 243)
+        Me.Write.Name = "Write"
+        Me.Write.Size = New System.Drawing.Size(75, 23)
+        Me.Write.TabIndex = 2
+        Me.Write.Text = "Write"
+        Me.Write.UseVisualStyleBackColor = True
         '
-        'Button1
+        'Read
         '
-        Me.Button1.Location = New System.Drawing.Point(412, 86)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(75, 23)
-        Me.Button1.TabIndex = 2
-        Me.Button1.Text = "Write"
-        Me.Button1.UseVisualStyleBackColor = True
-        '
-        'Button2
-        '
-        Me.Button2.Location = New System.Drawing.Point(258, 129)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(75, 23)
-        Me.Button2.TabIndex = 3
-        Me.Button2.Text = "Read"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.Read.Location = New System.Drawing.Point(200, 243)
+        Me.Read.Name = "Read"
+        Me.Read.Size = New System.Drawing.Size(75, 23)
+        Me.Read.TabIndex = 3
+        Me.Read.Text = "Read"
+        Me.Read.UseVisualStyleBackColor = True
         '
         'ListBox1
         '
         Me.ListBox1.FormattingEnabled = True
-        Me.ListBox1.Location = New System.Drawing.Point(258, 185)
+        Me.ListBox1.Location = New System.Drawing.Point(200, 128)
         Me.ListBox1.Name = "ListBox1"
-        Me.ListBox1.Size = New System.Drawing.Size(120, 95)
+        Me.ListBox1.Size = New System.Drawing.Size(156, 82)
         Me.ListBox1.TabIndex = 4
         '
-        'Button3
+        'Sort
         '
-        Me.Button3.Location = New System.Drawing.Point(258, 299)
-        Me.Button3.Name = "Button3"
-        Me.Button3.Size = New System.Drawing.Size(75, 23)
-        Me.Button3.TabIndex = 5
-        Me.Button3.Text = "Sort"
-        Me.Button3.UseVisualStyleBackColor = True
+        Me.Sort.Location = New System.Drawing.Point(240, 290)
+        Me.Sort.Name = "Sort"
+        Me.Sort.Size = New System.Drawing.Size(75, 23)
+        Me.Sort.TabIndex = 5
+        Me.Sort.Text = "Sort"
+        Me.Sort.UseVisualStyleBackColor = True
+        '
+        'TextBox1
+        '
+        Me.TextBox1.Location = New System.Drawing.Point(200, 82)
+        Me.TextBox1.Name = "TextBox1"
+        Me.TextBox1.Size = New System.Drawing.Size(156, 20)
+        Me.TextBox1.TabIndex = 6
         '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(592, 402)
-        Me.Controls.Add(Me.Button3)
+        Me.Controls.Add(Me.TextBox1)
+        Me.Controls.Add(Me.Sort)
         Me.Controls.Add(Me.ListBox1)
-        Me.Controls.Add(Me.Button2)
-        Me.Controls.Add(Me.Button1)
-        Me.Controls.Add(Me.NumericUpDown1)
+        Me.Controls.Add(Me.Read)
+        Me.Controls.Add(Me.Write)
         Me.Controls.Add(Me.Label1)
         Me.Name = "Form1"
         Me.Text = "Form1"
-        CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
     End Sub
 
     Friend WithEvents Label1 As Label
-    Friend WithEvents NumericUpDown1 As NumericUpDown
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents Write As Button
+    Friend WithEvents Read As Button
     Friend WithEvents ListBox1 As ListBox
-    Friend WithEvents Button3 As Button
+    Friend WithEvents Sort As Button
+    Friend WithEvents TextBox1 As TextBox
 End Class
