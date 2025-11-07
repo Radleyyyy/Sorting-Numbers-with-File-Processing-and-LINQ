@@ -28,12 +28,14 @@ Partial Class Form1
         Me.ListBox1 = New System.Windows.Forms.ListBox()
         Me.Sort = New System.Windows.Forms.Button()
         Me.TextBox1 = New System.Windows.Forms.TextBox()
+        Me.GroupBox1 = New System.Windows.Forms.GroupBox()
+        Me.GroupBox1.SuspendLayout()
         Me.SuspendLayout()
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(237, 66)
+        Me.Label1.Location = New System.Drawing.Point(59, 16)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(87, 13)
         Me.Label1.TabIndex = 0
@@ -41,7 +43,7 @@ Partial Class Form1
         '
         'Write
         '
-        Me.Write.Location = New System.Drawing.Point(281, 243)
+        Me.Write.Location = New System.Drawing.Point(25, 186)
         Me.Write.Name = "Write"
         Me.Write.Size = New System.Drawing.Size(75, 23)
         Me.Write.TabIndex = 2
@@ -50,7 +52,7 @@ Partial Class Form1
         '
         'Read
         '
-        Me.Read.Location = New System.Drawing.Point(200, 243)
+        Me.Read.Location = New System.Drawing.Point(106, 186)
         Me.Read.Name = "Read"
         Me.Read.Size = New System.Drawing.Size(75, 23)
         Me.Read.TabIndex = 3
@@ -60,14 +62,14 @@ Partial Class Form1
         'ListBox1
         '
         Me.ListBox1.FormattingEnabled = True
-        Me.ListBox1.Location = New System.Drawing.Point(200, 128)
+        Me.ListBox1.Location = New System.Drawing.Point(25, 80)
         Me.ListBox1.Name = "ListBox1"
         Me.ListBox1.Size = New System.Drawing.Size(156, 82)
         Me.ListBox1.TabIndex = 4
         '
         'Sort
         '
-        Me.Sort.Location = New System.Drawing.Point(240, 290)
+        Me.Sort.Location = New System.Drawing.Point(62, 228)
         Me.Sort.Name = "Sort"
         Me.Sort.Size = New System.Drawing.Size(75, 23)
         Me.Sort.TabIndex = 5
@@ -76,26 +78,37 @@ Partial Class Form1
         '
         'TextBox1
         '
-        Me.TextBox1.Location = New System.Drawing.Point(200, 82)
+        Me.TextBox1.Location = New System.Drawing.Point(25, 39)
         Me.TextBox1.Name = "TextBox1"
         Me.TextBox1.Size = New System.Drawing.Size(156, 20)
         Me.TextBox1.TabIndex = 6
+        '
+        'GroupBox1
+        '
+        Me.GroupBox1.BackColor = System.Drawing.SystemColors.ActiveCaption
+        Me.GroupBox1.Controls.Add(Me.ListBox1)
+        Me.GroupBox1.Controls.Add(Me.Read)
+        Me.GroupBox1.Controls.Add(Me.Sort)
+        Me.GroupBox1.Controls.Add(Me.Write)
+        Me.GroupBox1.Controls.Add(Me.TextBox1)
+        Me.GroupBox1.Controls.Add(Me.Label1)
+        Me.GroupBox1.Location = New System.Drawing.Point(214, 48)
+        Me.GroupBox1.Name = "GroupBox1"
+        Me.GroupBox1.Size = New System.Drawing.Size(204, 270)
+        Me.GroupBox1.TabIndex = 7
+        Me.GroupBox1.TabStop = False
         '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(592, 402)
-        Me.Controls.Add(Me.TextBox1)
-        Me.Controls.Add(Me.Sort)
-        Me.Controls.Add(Me.ListBox1)
-        Me.Controls.Add(Me.Read)
-        Me.Controls.Add(Me.Write)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.GroupBox1)
         Me.Name = "Form1"
         Me.Text = "Form1"
+        Me.GroupBox1.ResumeLayout(False)
+        Me.GroupBox1.PerformLayout()
         Me.ResumeLayout(False)
-        Me.PerformLayout()
 
     End Sub
 
@@ -105,4 +118,5 @@ Partial Class Form1
     Friend WithEvents ListBox1 As ListBox
     Friend WithEvents Sort As Button
     Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents GroupBox1 As GroupBox
 End Class
